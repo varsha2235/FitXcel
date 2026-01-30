@@ -1,0 +1,23 @@
+{
+  "name": "New folder",
+  "description": "",
+  "url": "",
+  "license": "",
+  "mainFile": "",
+  "project-type": "",
+  "supported-extensions": [
+    ".py",
+    ".html",
+    ".jpg",
+    ".png",
+    ".ui",
+    ".css",
+    ".json",
+    ".js",
+    ".ini"
+  ],
+  "indentation": 4,
+  "use-tabs": false,
+  "pythonPath": "python",
+  "PYTHONPATH": "",
+  "additional_builtins": 
